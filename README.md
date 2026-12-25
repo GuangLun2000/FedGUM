@@ -1,11 +1,3 @@
-# FedGUM attack
-
-- Poster: Graph Learning-based Update Manipulation Attack on Federated Fine-Tuning of LLMs over Wireless Networks
-- Author: [Hanlin Cai](https://caihanlin.com/)
-- Submitted to MobiSys 2026 Poster Session.
-
-## File Structure
-
 ```
 .
 ├── .gitignore
